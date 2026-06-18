@@ -1,0 +1,54 @@
+.container{
+	width: 400px;
+	border: 1px solid #000000;
+	padding: 10px;
+	margin-bottom: 20px;
+}
+
+.container--grid{
+	display: grid;
+}
+
+.container__item{
+	border: 1px solid #000000;
+}
+
+.container__item--red {
+	background-color: #f64d2e;
+}
+
+.container__item--green {
+	background-color: #1ac51a;
+}
+
+.container__item--blue {
+	background-color: #4747f4;
+}
+
+.container__item--orange {
+	background-color: #eca03c;
+}
+
+.container__item--yellow {
+	background-color: #fff479;
+}
+
+.container__item--pink {
+	background-color: #dd4a83;
+}
+
+.container--first {
+	grid-template-columns: 200px 200px; /*Количество и ширина столбцов. В данном примере два равных столбца*/
+}
+
+.container--second {
+	grid-template-columns: 1fr 1fr 3fr; /*fr - единица гибкости. Использование этих единиц означает, что все пространство для размещения элементов будет разбито на одинаковые доли или фракции. В данном примере три столбца, два занимают равное пространство, а третий в три раза больше */
+}
+
+.container--third {
+	grid-template-columns: 200px 25% 0.75fr 1fr; /*fr - могут быть и дробными. Задавать ширину можно в px, % и fr одновременно. В px размер будет статический, а в fr занимает всё оставшееся пространства родительского класса.*/
+}
+
+.container--fourth {
+	grid-template-columns: repeat(3, 1fr); /*Функция синтаксический сахар repeat позволяет создать столбцы одинакового размера */
+}
